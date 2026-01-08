@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Budget Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Gestionnaire de Budget</h1>
+        
+        <div class="main-content">
+            <div class="left-panel">
+                <div class="balance-card">
+                    <h3>Solde Actuel</h3>
+                    <h1 id="balance">0.00€</h1>
+                </div>
+
+                <div class="inc-exp-container">
+                    <div>
+                        <h4>Revenus</h4>
+                        <p id="money-plus" class="money plus">+0.00€</p>
+                    </div>
+                    <div>
+                        <h4>Dépenses</h4>
+                        <p id="money-minus" class="money minus">-0.00€</p>
+                    </div>
+                </div>
+
+                <h3>Nouvelle Transaction</h3>
+                <form id="form">
+                    <div class="form-control">
+                        <label for="text">Nom de la dépense</label>
+                        <input type="text" id="text" placeholder="Ex: Salaire, Courses..." required>
+                    </div>
+                    <div class="form-control">
+                        <label for="amount">Montant <br> (négatif - dépense, positif + revenu)</label>
+                        <input type="number" id="amount" placeholder="Ex: -20 ou 1000" required>
+                    </div>
+                    <button class="btn">Ajouter la transaction</button>
+                </form>
+            </div>
+
+            <div class="right-panel">
+                <h3>Répartition</h3>
+                <div class="chart-container">
+                    <canvas id="budgetChart"></canvas>
+                </div>
+
+                <h3>Historique</h3>
+                <ul id="list" class="list">
+                    </ul>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

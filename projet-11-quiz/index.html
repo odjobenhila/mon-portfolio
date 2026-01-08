@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Quiz JavaScript</h1>
+        
+        <div class="quiz-header">
+            <span id="timer-text">Temps : <span id="timer">10</span>s</span>
+            <span id="score-text">Score : <span id="score">0</span></span>
+        </div>
+
+        <div id="quiz">
+            <h2 id="question">Question s'affichera ici</h2>
+            
+            <div id="answer-buttons" class="btn-grid">
+                </div>
+            
+            <button id="next-btn" class="next-btn" disabled>Question Suivante</button>
+        </div>
+
+        <div id="results" class="hide">
+            <h2>Quiz Terminé !</h2>
+            <p>Votre Score Final : <span id="final-score"></span> / <span id="total-questions"></span></p>
+            <button id="restart-btn" class="next-btn">Recommencer</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

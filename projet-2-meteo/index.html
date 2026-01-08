@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Météo App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="card">
+        <div class="search">
+            <input type="text" id="cityInput" placeholder="Entrez une ville..." spellcheck="false">
+            <button id="searchBtn">🔍</button>
+        </div>
+        
+        <div class="weatherbox" id="weatherBox" style="display: none;">
+            <h2 id="cityName">Paris</h2>
+            <h1 id="temp">20°C</h1>
+            <p id="description">Nuageux</p>
+        </div>
+
+        <div class="error" id="errorMsg" style="display: none;">
+            <p>Ville non trouvée !</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

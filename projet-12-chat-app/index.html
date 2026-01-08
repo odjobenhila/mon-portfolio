@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat en Temps Réel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="chat-container">
+        <h1>Mon Chat Firebase</h1>
+
+        <div id="messages-container" class="messages-container">
+            </div>
+
+        <form id="message-form" class="message-form">
+            <input type="text" id="username" placeholder="Pseudo" required>
+            <input type="text" id="message-input" placeholder="Écrivez votre message..." required>
+            <button type="submit">Envoyer</button>
+        </form>
+    </div>
+
+    <script type="module">
+        // 1. Colle ta configuration Firebase ici !
+        // Tu dois ABSOLUMENT changer les valeurs suivantes par celles de ta console Firebase.
+        const firebaseConfig = {
+            apiKey: "VOTRE_API_KEY",
+            authDomain: "VOTRE_AUTH_DOMAIN",
+            projectId: "VOTRE_PROJECT_ID",
+            storageBucket: "VOTRE_STORAGE_BUCKET",
+            messagingSenderId: "VOTRE_MESSAGING_SENDER_ID",
+            appId: "VOTRE_APP_ID"
+        };
+        
+        // 2. Importe et initialise Firebase
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/9/firebase-app.js";
+        import { getFirestore, collection, addDoc, query, orderBy, onSnapshot } from "https://www.gstatic.com/firebasejs/9/firebase-firestore.js";
+
+        const app = initializeApp(firebaseConfig);
+        const db = getFirestore(app);
+        
+        // 3. Passe les objets Firebase au script principal
+        window.db = db;
+        window.collection = collection;
+        window.addDoc = addDoc;
+        window.query = query;
+        window.orderBy = orderBy;
+        window.onSnapshot = onSnapshot;
+
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

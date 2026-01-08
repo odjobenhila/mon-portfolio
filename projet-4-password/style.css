@@ -1,0 +1,119 @@
+/* Import de la police Google */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: #4285F4; /* Bleu Google */
+}
+
+.container {
+    width: 450px;
+    background: #fff;
+    border-radius: 8px;
+    padding: 28px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.container h2 {
+    font-size: 1.4rem;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.input-box {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.input-box input {
+    width: 100%;
+    height: 50px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+    padding: 0 50px 0 15px;
+    font-size: 1.1rem;
+    color: #333;
+    background: #f4f4f4;
+}
+
+.input-box span { /* L'icône copier */
+    position: absolute;
+    right: 13px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #707070;
+    cursor: pointer;
+    font-size: 1.5rem;
+}
+
+.input-box span:hover {
+    color: #4285F4;
+}
+
+.pass-settings .options {
+    list-style: none;
+    margin-top: 15px;
+}
+
+.pass-settings .option {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.pass-settings .option input {
+    height: 16px;
+    width: 16px;
+    cursor: pointer;
+}
+
+.pass-settings .option label {
+    padding-left: 10px;
+    cursor: pointer;
+    color: #4f4f4f;
+}
+
+.pass-length {
+    margin: 20px 0;
+}
+
+.pass-length .details {
+    display: flex;
+    justify-content: space-between;
+}
+
+.pass-length input {
+    width: 100%;
+    height: 5px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.generate-btn {
+    width: 100%;
+    height: 50px;
+    background: #4285F4;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+    color: #fff;
+    font-size: 1.1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.generate-btn:hover {
+    background: #2c6cd3;
+}

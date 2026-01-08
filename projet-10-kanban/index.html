@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kanban Board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="kanban-board">
+        <h1>Mon Tableau de Tâches</h1>
+
+        <div class="column" id="todo-column">
+            <h2>À faire</h2>
+            <div class="items" id="todo-items">
+                <div class="item" draggable="true">Créer le portfolio final</div>
+                <div class="item" draggable="true">Tester le projet Kanban</div>
+            </div>
+            <button class="add-btn" onclick="addItem('todo-items')">+ Ajouter une tâche</button>
+            <button class="delete-btn">x</button>
+        </div>
+
+        <div class="column" id="doing-column">
+            <h2>En cours</h2>
+            <div class="items" id="doing-items">
+                <div class="item" draggable="true">Coder le Drag & Drop JS</div>
+            </div>
+            <button class="add-btn" onclick="addItem('doing-items')">+ Ajouter une tâche</button>
+            <button class="delete-btn">x</button>
+        </div>
+
+        <div class="column" id="done-column">
+            <h2>Terminé</h2>
+            <div class="items" id="done-items">
+                <div class="item" draggable="true">Finir le Projet 9</div>
+            </div>
+            <button class="add-btn" onclick="addItem('done-items')">+ Ajouter une tâche</button>
+            <button class="delete-btn">x</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
